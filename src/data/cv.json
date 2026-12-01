@@ -52,8 +52,12 @@
       "skills": ["Vue.js", "React.js", "Next.js", "Nuxt.js", "Tailwind CSS", "Three.js"]
     },
     {
+      "category": "QA & Testing Ecosystem",
+      "skills": ["Playwright", "Selenium", "JIRA", "JUnit 5", "Postman", "API Testing", "E2E & Regression Testing"]
+    },
+    {
       "category": "Tools & Infrastructure",
-      "skills": ["Git", "Docker", "Postman", "PostgreSQL", "MySQL", "SQLite", "VS Code"]
+      "skills": ["Git", "Docker", "PostgreSQL", "MySQL", "SQLite", "VS Code"]
     },
     {
       "category": "IoT, AI, AR & Interactive Tech",
@@ -63,6 +67,7 @@
   "tech_stack": [
     "Laravel", "Springboot", "Go-Lang", "Django",
     "Vue JS", "React", "Next JS", "Tailwind",
+    "Playwright", "Selenium", "JIRA", "Postman", "JUnit 5",
     "MySQL", "PostgreSQL", "SQLite", "Docker", "Git",
     "IoT / Arduino", "Unity", "Three.js"
   ],
