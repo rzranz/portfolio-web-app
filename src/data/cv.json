@@ -182,8 +182,9 @@
     },
     {
       "id": "rann-optik",
-      "title": "Rann Optik — Virtual Try-On & 3D Optical Commerce",
+      "title": "Rann Optik — Modern Eyewear & Virtual Try-On Studio",
       "company": "Personal Engineering Project",
+      "company_url": "https://rannoptik-six.vercel.app/",
       "period": "2026",
       "year": "2026",
       "category": "AR & 3D",
@@ -194,7 +195,7 @@
         "/projects/rann-optik-catalog.jpg",
         "/projects/rann-optik-overview.jpg"
       ],
-      "live_url": "",
+      "live_url": "https://rannoptik-six.vercel.app/",
       "github_url": "https://github.com/rzranz",
       "description": "Modern optical e-commerce platform equipped with Live Camera & Selfie Virtual Try-On, 3D Material Frame Inspection, real-scale millimeter facial proportion calibration (140mm), interactive lens coating simulator (Blueray, Photochromic, Bluecromic), and multi-branch eye checkup booking.",
       "stack": ["Three.js", "WebRTC / AR Try-On", "React", "TypeScript", "Tailwind CSS", "3D Material Preview"],

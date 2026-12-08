@@ -371,7 +371,7 @@ window.PROJECTS = [
   },
   {
     "slug": "rann-optik",
-    "title": "Rann Optik \u2014 Virtual Try-On & 3D Optical Commerce",
+    "title": "Rann Optik \u2014 Modern Eyewear & Virtual Try-On Studio",
     "shortTitle": "Rann Optik",
     "category": "AR & 3D",
     "company": "Personal Engineering Project",
@@ -399,10 +399,10 @@ window.PROJECTS = [
       "/projects/rann-optik-overview.jpg"
     ],
     "cardImage": "/experience/thumbs/rann-optik.webp",
-    "liveUrl": "",
+    "liveUrl": "https://rannoptik-six.vercel.app/",
     "githubUrl": "https://github.com/rzranz",
-    "url": "https://github.com/rzranz",
-    "cta": "View on GitHub",
+    "url": "https://rannoptik-six.vercel.app/",
+    "cta": "Visit Live Platform",
     "lines": [
       "Live Camera & Selfie Virtual Try-On",
       "3D Frame & Material Inspection"
