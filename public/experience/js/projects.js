@@ -330,5 +330,43 @@ window.PROJECTS = [
       "Super Admin HRMS Dashboard",
       "Public Talent Hub Directory"
     ]
+  },
+  {
+    "slug": "ekara",
+    "title": "Ekara Coffee & Eatery \u2014 Multi-Outlet Cafe & Menu Platform",
+    "shortTitle": "Ekara Coffee & Eatery",
+    "category": "Fullstack",
+    "company": "Personal Engineering Project",
+    "period": "2026",
+    "year": "2026",
+    "device": "desktop",
+    "description": "Interactive multi-outlet coffee & eatery web platform for Ekara Bandung featuring a classic editorial interface, real-time WIB local-time branch open/closed status across 4 Bandung outlets (Bukit Jarian, Gunung Kencana, Lodaya, Panaitan), full 61-item culinary catalog, and table reservation flow deployed on Vercel.",
+    "highlights": [
+      "Real-Time WIB Outlet Status: Automatically computes open/closed status per Bandung branch based on local WIB operating hours",
+      "Interactive 4-Branch Sanctuary Switcher: Showcases outlet details, ambience tags, Google Maps links, and branch-specific table reservation",
+      "Curated Signature & 61-Menu Catalog: Structured dish & beverage showcase with Best Seller, Signature, and Sharing badges"
+    ],
+    "services": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Responsive UI",
+      "Vercel"
+    ],
+    "metrics": "4 Bandung Outlets \u00b7 61 Menu Items \u00b7 Live on Vercel",
+    "images": [
+      "/projects/ekara-hero.jpg",
+      "/projects/ekara-outlets.jpg",
+      "/projects/ekara-menu.jpg"
+    ],
+    "cardImage": "/experience/thumbs/ekara.webp",
+    "liveUrl": "https://ekara-prototype.vercel.app/",
+    "githubUrl": "https://github.com/rzranz",
+    "url": "https://ekara-prototype.vercel.app/",
+    "cta": "Visit Live Platform",
+    "lines": [
+      "Real-Time WIB Outlet Status",
+      "Interactive 4-Branch Sanctuary Switcher"
+    ]
   }
 ];

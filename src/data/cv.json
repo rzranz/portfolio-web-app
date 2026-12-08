@@ -181,6 +181,33 @@
       "metrics": "Deterministic Integer Math · <50ms Concurrency · Single Binary (embed.FS)"
     },
     {
+      "id": "ekara",
+      "title": "Ekara Coffee & Eatery — Multi-Outlet Cafe & Menu Platform",
+      "company": "Personal Engineering Project",
+      "company_url": "https://ekara-prototype.vercel.app/",
+      "period": "2026",
+      "year": "2026",
+      "category": "Fullstack",
+      "featured": true,
+      "image": "/projects/ekara-hero.jpg",
+      "gallery": [
+        "/projects/ekara-hero.jpg",
+        "/projects/ekara-outlets.jpg",
+        "/projects/ekara-menu.jpg"
+      ],
+      "live_url": "https://ekara-prototype.vercel.app/",
+      "github_url": "https://github.com/rzranz",
+      "description": "Interactive multi-outlet coffee & eatery web platform for Ekara Bandung featuring a classic editorial interface, real-time WIB local-time branch open/closed status across 4 Bandung outlets (Bukit Jarian, Gunung Kencana, Lodaya, Panaitan), full 61-item culinary catalog, and table reservation flow deployed on Vercel.",
+      "stack": ["React", "TypeScript", "Tailwind CSS", "Responsive UI", "Vercel"],
+      "tags": ["Personal Project", "Editorial Web", "Multi-Outlet", "Live on Vercel"],
+      "highlights": [
+        "Real-Time WIB Outlet Status: Automatically computes open/closed status per Bandung branch based on local WIB operating hours",
+        "Interactive 4-Branch Sanctuary Switcher: Showcases outlet details, ambience tags, Google Maps links, and branch-specific table reservation",
+        "Curated Signature & 61-Menu Catalog: Structured dish & beverage showcase with Best Seller, Signature, and Sharing badges"
+      ],
+      "metrics": "4 Bandung Outlets · 61 Menu Items · Live on Vercel"
+    },
+    {
       "id": "finvault",
       "title": "FinVault — Real-Time Cash & Investment Ledger",
       "company": "Personal Engineering Project",
