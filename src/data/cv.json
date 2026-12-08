@@ -181,6 +181,32 @@
       "metrics": "Deterministic Integer Math · <50ms Concurrency · Single Binary (embed.FS)"
     },
     {
+      "id": "rann-optik",
+      "title": "Rann Optik — Virtual Try-On & 3D Optical Commerce",
+      "company": "Personal Engineering Project",
+      "period": "2026",
+      "year": "2026",
+      "category": "AR & 3D",
+      "featured": true,
+      "image": "/projects/rann-optik-tryon.jpg",
+      "gallery": [
+        "/projects/rann-optik-tryon.jpg",
+        "/projects/rann-optik-catalog.jpg",
+        "/projects/rann-optik-overview.jpg"
+      ],
+      "live_url": "",
+      "github_url": "https://github.com/rzranz",
+      "description": "Modern optical e-commerce platform equipped with Live Camera & Selfie Virtual Try-On, 3D Material Frame Inspection, real-scale millimeter facial proportion calibration (140mm), interactive lens coating simulator (Blueray, Photochromic, Bluecromic), and multi-branch eye checkup booking.",
+      "stack": ["Three.js", "WebRTC / AR Try-On", "React", "TypeScript", "Tailwind CSS", "3D Material Preview"],
+      "tags": ["Virtual Try-On", "3D Preview", "Optical Commerce", "Personal Project"],
+      "highlights": [
+        "Live Camera & Selfie Virtual Try-On: Real-time eyewear fitting calibrated to physical frame width (mm) and face-shape recommendation",
+        "3D Frame & Material Inspection: Interactive 3D eyewear preview (Inspeksi 3D) highlighting acetate, titanium, and hinge craftsmanship",
+        "Dynamic Lens & Pricing Configurator: Interactive lens selection (Standar, Blueray, Photochromic, Bluecromic) with real-time package estimation and store branch booking"
+      ],
+      "metrics": "AR Virtual Try-On · 3D Material Preview · Real-Scale mm Fit"
+    },
+    {
       "id": "ekara",
       "title": "Ekara Coffee & Eatery — Multi-Outlet Cafe & Menu Platform",
       "company": "Personal Engineering Project",

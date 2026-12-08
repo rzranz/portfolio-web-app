@@ -368,5 +368,44 @@ window.PROJECTS = [
       "Real-Time WIB Outlet Status",
       "Interactive 4-Branch Sanctuary Switcher"
     ]
+  },
+  {
+    "slug": "rann-optik",
+    "title": "Rann Optik \u2014 Virtual Try-On & 3D Optical Commerce",
+    "shortTitle": "Rann Optik",
+    "category": "AR & 3D",
+    "company": "Personal Engineering Project",
+    "period": "2026",
+    "year": "2026",
+    "device": "desktop",
+    "description": "Modern optical e-commerce platform equipped with Live Camera & Selfie Virtual Try-On, 3D Material Frame Inspection, real-scale millimeter facial proportion calibration (140mm), interactive lens coating simulator (Blueray, Photochromic, Bluecromic), and multi-branch eye checkup booking.",
+    "highlights": [
+      "Live Camera & Selfie Virtual Try-On: Real-time eyewear fitting calibrated to physical frame width (mm) and face-shape recommendation",
+      "3D Frame & Material Inspection: Interactive 3D eyewear preview (Inspeksi 3D) highlighting acetate, titanium, and hinge craftsmanship",
+      "Dynamic Lens & Pricing Configurator: Interactive lens selection (Standar, Blueray, Photochromic, Bluecromic) with real-time package estimation and store branch booking"
+    ],
+    "services": [
+      "Three.js",
+      "WebRTC / AR Try-On",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "3D Material Preview"
+    ],
+    "metrics": "AR Virtual Try-On \u00b7 3D Material Preview \u00b7 Real-Scale mm Fit",
+    "images": [
+      "/projects/rann-optik-tryon.jpg",
+      "/projects/rann-optik-catalog.jpg",
+      "/projects/rann-optik-overview.jpg"
+    ],
+    "cardImage": "/experience/thumbs/rann-optik.webp",
+    "liveUrl": "",
+    "githubUrl": "https://github.com/rzranz",
+    "url": "https://github.com/rzranz",
+    "cta": "View on GitHub",
+    "lines": [
+      "Live Camera & Selfie Virtual Try-On",
+      "3D Frame & Material Inspection"
+    ]
   }
 ];
