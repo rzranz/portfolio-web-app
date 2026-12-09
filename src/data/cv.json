@@ -189,11 +189,12 @@
       "year": "2026",
       "category": "AR & 3D",
       "featured": true,
-      "image": "/projects/rann-optik-tryon.jpg",
+      "image": "/projects/rann-optik-hero.jpg",
       "gallery": [
+        "/projects/rann-optik-hero.jpg",
         "/projects/rann-optik-tryon.jpg",
-        "/projects/rann-optik-catalog.jpg",
-        "/projects/rann-optik-overview.jpg"
+        "/projects/rann-optik-detail.jpg",
+        "/projects/rann-optik-stores.jpg"
       ],
       "live_url": "https://rannoptik-six.vercel.app/",
       "github_url": "https://github.com/rzranz",

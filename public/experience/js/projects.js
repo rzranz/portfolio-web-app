@@ -394,9 +394,10 @@ window.PROJECTS = [
     ],
     "metrics": "AR Virtual Try-On \u00b7 3D Material Preview \u00b7 Real-Scale mm Fit",
     "images": [
+      "/projects/rann-optik-hero.jpg",
       "/projects/rann-optik-tryon.jpg",
-      "/projects/rann-optik-catalog.jpg",
-      "/projects/rann-optik-overview.jpg"
+      "/projects/rann-optik-detail.jpg",
+      "/projects/rann-optik-stores.jpg"
     ],
     "cardImage": "/experience/thumbs/rann-optik.webp",
     "liveUrl": "https://rannoptik-six.vercel.app/",
